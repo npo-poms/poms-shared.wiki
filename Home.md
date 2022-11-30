@@ -12,7 +12,7 @@ Never existed in this project. 7.0.* version of applications where using java 11
 Last version with java 8, used to be dependency of 7.0.x versions of actual applications
 
 ## 6.0.* 
-First version as used new hosting platform (openshift)
+First version as used new hosting platform (openshift). 
 
 ## <= 5.x 
 These versions where hosted on netboot @ NPO
